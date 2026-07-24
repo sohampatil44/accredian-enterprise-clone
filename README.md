@@ -8,8 +8,9 @@ A partial clone of the [Accredian Enterprise](https://enterprise.accredian.com/)
 
 ## 🔗 Links
 
-- **Live deployed link:** _add your Vercel URL here after deploying_
-- **GitHub repo:** _add your repo URL here after pushing_
+- **Live deployed link:** accredian-enterprise-clone-xi-ecru vercel.app
+
+- **GitHub repo:** https://github.com/sohampatil44/accredian-enterprise-clone.git
 
 ---
 
